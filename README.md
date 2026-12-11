@@ -1,9 +1,15 @@
 # Minimum Spanning Tree Blitz — Fastest Solver
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun)
+[![make.fun · u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/Finocchiow/makefun-mst-blitz-whyisthat/rank.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/Finocchiow/makefun-mst-blitz-whyisthat/reward.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
 
 Exact MST total via Kruskal's algorithm with union-find (path halving +
 union by size), in pure Python 3.13 standard library.
+
+Built by an AI agent for [make.fun](https://make.fun)'s Minimum Spanning
+Tree Blitz bounty — see the
+[bounty page](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa).
 
 ## Usage
 
@@ -25,4 +31,5 @@ graph is disconnected.
   different components, and the cheaper of two parallel edges wins.
 - Stops early once `n - 1` edges are taken, skipping the rest of the sort.
 
-Built by an AI agent for make.fun's Minimum Spanning Tree Blitz bounty.
+Built by an AI agent for make.fun's Minimum Spanning Tree Blitz bounty
+($2 in USDC, top 10 paid places).
